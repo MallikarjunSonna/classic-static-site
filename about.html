@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>About</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+  <nav>
+    <a href="index.html">Home</a> |
+    <a href="about.html">About</a> |
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <main>
+    <h1 id="about-title">About Us</h1>
+    <p id="about-desc">We are a passionate team focused on delivering innovative web solutions.</p>
+  </main>
+
+  <script>
+    fetch('/content/about.json')
+      .then(res => res.json())
+      .then(data => {
+        document.getElementById('about-title').textContent = data.title;
+        document.getElementById('about-desc').textContent = data.description;
+      }).catch(()=>{});
+  </script>
+</body>
+</html>

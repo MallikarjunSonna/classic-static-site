@@ -1,0 +1,5 @@
+body { font-family: Arial, sans-serif; margin: 30px; background:#f7fafc; color:#111; }
+nav { margin-bottom: 24px; }
+a { color:#0b76ef; text-decoration:none; margin-right:8px; }
+main { background:white; padding:20px; border-radius:8px; box-shadow:0 4px 12px rgba(0,0,0,0.06); }
+h1 { font-size:24px; margin-bottom:8px; }
